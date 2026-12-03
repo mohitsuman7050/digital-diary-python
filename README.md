@@ -52,3 +52,11 @@ Mohit Kumar suman
 B.Tech Computer Science and Engineering
 
 Rungta International Skills University
+
+## Project Mentor
+
+**Mentored by:** [Mr. Satyaprakash Sethy](https://github.com/SATYAPRAKASHSETHY)
+
+**GitHub:** [@SATYAPRAKASHSETHY](https://github.com/SATYAPRAKASHSETHY)
+
+**Role:** Python Mentor / Technical Guide
